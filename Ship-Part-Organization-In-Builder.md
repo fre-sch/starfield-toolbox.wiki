@@ -4,6 +4,8 @@ A description of how data in ESM relates to behavior of parts and menu organizat
 
 ## Record data
 
+These descriptions are not exhaustive, these records can have many other properties. This section only describes the known properties that are relevant to behavior and structure of parts in the ship builder.
+
 **COBJ -- Constructible Object**
 
 * `CNAM - Created Object` -- a reference to a GBFM.
